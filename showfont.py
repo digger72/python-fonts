@@ -7,10 +7,10 @@ from math import sin
 # Einstellungen
 #
 scale = 1               # Vergrößerungsfaktor für die Anzeige
-winwidth = 256          # Fenstergröße x
-winheight = 128          # Fenstergröße y
+winwidth = 256          # Fenstergröße x (nicht ändern)
+winheight = 128         # Fenstergröße y (nicht ändern)
 backcolor = '#000000'   # Hintergrundfarbe
-forecolor = '#ffffff'   # Vordergrundfarbe
+forecolor = '#cccccc'   # Vordergrundfarbe
 #
 # Funktion Font-File einlesen
 #
@@ -93,9 +93,6 @@ def showFont(font):
                 putPixel(char, row, 1, scale)
             if line & 128:
                 putPixel(char, row, 0, scale)
-#            print(hex(line), end=' ')
-#        print()
-#    exit()
 
     tkinter.mainloop()
 
