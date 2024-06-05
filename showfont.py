@@ -6,7 +6,7 @@ from math import sin
 #
 # Einstellungen
 #
-scale = 1               # Vergrößerungsfaktor für die Anzeige
+scale = 2               # Vergrößerungsfaktor für die Anzeige
 winwidth = 256          # Fenstergröße x (nicht ändern)
 winheight = 128         # Fenstergröße y (nicht ändern)
 backcolor = '#000000'   # Hintergrundfarbe
