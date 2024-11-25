@@ -16,4 +16,4 @@ Das Script ist lauffähig unter Windows und Linux und es gibt keine weiteren Abh
 
 Kontakt
 -------
-Fragen, Anregungen Kritik bitte an digger@code42.cc
+Fragen, Anregungen Kritik bitte an digger@barum.de
